@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Model Binaries (Output)
+*.gensim
+*.npy
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

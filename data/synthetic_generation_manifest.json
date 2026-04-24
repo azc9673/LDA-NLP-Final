@@ -1,0 +1,95 @@
+{
+  "dataset_name": "synthetic_x_feed_dataset",
+  "purpose": "Synthetic/mock feed data for pipeline testing only. Not real observations.",
+  "num_rows": 720,
+  "num_participants": 3,
+  "sessions_per_participant": 4,
+  "posts_per_feed_per_session": 30,
+  "feed_types": [
+    "for_you",
+    "following"
+  ],
+  "participants": {
+    "u01": {
+      "label": "participant_1",
+      "following_weights": {
+        "ai": 0.18,
+        "gaming": 0.16,
+        "basketball": 0.12,
+        "music": 0.11,
+        "politics": 0.09,
+        "finance": 0.08,
+        "movies": 0.08,
+        "travel": 0.06,
+        "climate": 0.06,
+        "art": 0.06
+      },
+      "for_you_weights": {
+        "ai": 0.34,
+        "gaming": 0.27,
+        "basketball": 0.16,
+        "finance": 0.08,
+        "politics": 0.05,
+        "music": 0.04,
+        "movies": 0.03,
+        "travel": 0.03
+      }
+    },
+    "u02": {
+      "label": "participant_2",
+      "following_weights": {
+        "politics": 0.16,
+        "climate": 0.15,
+        "travel": 0.14,
+        "music": 0.1,
+        "art": 0.1,
+        "movies": 0.1,
+        "health": 0.09,
+        "basketball": 0.06,
+        "fashion": 0.05,
+        "ai": 0.05
+      },
+      "for_you_weights": {
+        "politics": 0.31,
+        "climate": 0.24,
+        "travel": 0.15,
+        "health": 0.1,
+        "movies": 0.07,
+        "music": 0.05,
+        "art": 0.04,
+        "fashion": 0.04
+      }
+    },
+    "u03": {
+      "label": "participant_3",
+      "following_weights": {
+        "finance": 0.16,
+        "sportsbiz": 0.14,
+        "movies": 0.13,
+        "music": 0.11,
+        "fashion": 0.1,
+        "gaming": 0.09,
+        "travel": 0.08,
+        "health": 0.07,
+        "crypto": 0.06,
+        "ai": 0.06
+      },
+      "for_you_weights": {
+        "finance": 0.29,
+        "sportsbiz": 0.23,
+        "movies": 0.14,
+        "fashion": 0.11,
+        "music": 0.08,
+        "crypto": 0.07,
+        "travel": 0.04,
+        "gaming": 0.04
+      }
+    }
+  },
+  "notes": [
+    "For You distributions were intentionally made narrower than Following distributions.",
+    "Text was generated from topic templates with social-media style noise, hashtags, mentions, and occasional URLs.",
+    "Use synthetic_raw_posts.csv for the actual preprocessing/LDA pipeline.",
+    "Use synthetic_raw_posts_with_labels.csv or synthetic_topic_summary.csv only for debugging/validation."
+  ]
+}

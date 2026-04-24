@@ -1,0 +1,18 @@
+{
+  "input_path": "data\\raw_posts.csv",
+  "raw_post_count": 6,
+  "processed_post_count": 6,
+  "grouped_document_count": 4,
+  "train_document_count": 2,
+  "dev_document_count": 0,
+  "test_document_count": 2,
+  "selected_num_topics": 2,
+  "coherence_metric": "u_mass",
+  "coherence_scores": {
+    "2": -15.393070820209775,
+    "3": -15.393070820209777,
+    "4": -15.393070820209775
+  },
+  "dictionary_size": 8,
+  "output_dir": "outputs"
+}

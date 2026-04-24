@@ -1,0 +1,7 @@
+user_id,session_id,feed_type,position,post_id,author_handle,text,collected_at
+u01,s01,for_you,1,p001,userA,"Big game tonight #NBA",2026-04-22T18:00:00
+u01,s01,for_you,2,p002,userB,"Election update from Washington",2026-04-22T18:00:05
+u01,s01,following,1,p101,userC,"New song dropping this weekend",2026-04-22T18:03:00
+u01,s01,following,2,p102,userD,"Playoff race getting intense",2026-04-22T18:03:05
+u02,s02,for_you,1,p201,userE,"Markets down after big tech earnings",2026-04-22T19:00:00
+u02,s02,following,1,p301,userF,"Local art show opening tonight",2026-04-22T19:04:00

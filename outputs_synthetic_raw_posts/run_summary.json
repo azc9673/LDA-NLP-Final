@@ -1,0 +1,18 @@
+{
+  "input_path": "data\\synthetic_raw_posts.csv",
+  "raw_post_count": 720,
+  "processed_post_count": 720,
+  "grouped_document_count": 72,
+  "train_document_count": 42,
+  "dev_document_count": 12,
+  "test_document_count": 18,
+  "selected_num_topics": 2,
+  "coherence_metric": "u_mass",
+  "coherence_scores": {
+    "2": -0.4032336855147487,
+    "3": -3.2128888121425234,
+    "4": -3.115615749579156
+  },
+  "dictionary_size": 693,
+  "output_dir": "outputs_synthetic_raw_posts"
+}

@@ -1,0 +1,3 @@
+doc_id,user_id,session_id,feed_type,chunk_id,token_count,topic_0,topic_1
+u01_s01_for_you_0,u01,s01,for_you,0,7,0.9167660269864046,0.08323397301359535
+u01_s01_following_0,u01,s01,following,0,8,0.9015933871269226,0.09840661287307739
