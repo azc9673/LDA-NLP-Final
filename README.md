@@ -42,7 +42,7 @@ python -m pip install -r requirements.txt
 Run the pipeline:
 
 ```powershell
-python .\run_pipeline.py
+python .\run_pipeline.py --input data/raw_posts.csv
 ```
 
 Artifacts will be written to `outputs/` by default.
