@@ -66,6 +66,27 @@ Each run writes a folder containing:
 - `topics.json`: top words for each discovered topic
 - `run_summary.json`: run metadata including document counts, selected topic count, coherence scores, and dictionary size
 
+## How To Interpret The Final Results
+The most important output file is:
+
+- `feed_comparisons.csv`
+
+This is the final comparison table for the project goal. Each row compares the `for_you` and `following` feeds for one `(user_id, session_id)` pair.
+
+Key columns:
+- `entropy_for_you` and `entropy_following`: higher means the feed is more evenly spread across topics
+- `entropy_delta`: `following - for_you`; positive means `following` is more topically diverse by entropy
+- `coverage_for_you` and `coverage_following`: number of topics above the coverage threshold
+- `coverage_delta`: `following - for_you`; positive means `following` covers more active topics
+- `kl_fy_to_following` and `kl_following_to_fy`: directional divergence scores; larger means the feeds are more different
+- `js_divergence`: symmetric divergence score; this is usually the easiest single number to use when describing how different the two feeds are
+
+Recommended reading order for outputs:
+- start with `feed_comparisons.csv` for the final metrics
+- use `feed_topics.csv` to inspect the actual topic mixtures behind those metrics
+- use `topics.json` to understand what the discovered topics represent
+- use `all_document_topics.csv` only when you need to trace a feed result back to individual document chunks
+
 ## Notes
 - The pipeline uses `gensim` stopwords during preprocessing.
 - Document topic vectors are aggregated to the feed level using token-count weighting.
